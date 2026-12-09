@@ -6,7 +6,7 @@
 
 **English** | [中文](README_zh.md)
 
-[Source code](src/aspect/) | [Parameter reference](docs/parameters.md) | [San Jacinto example](notebooks/)
+[Source code](src/aspect/) | [Parameter reference](docs/parameters.md) | [San Jacinto example](notebooks/) | [Catalogs used](docs/catalogs.md)
 
 ASPECT is a Python workflow for identifying and classifying earthquake sequences and testing their spatiotemporal migration from an earthquake catalog. Its modular algorithms and YAML configuration support both complete runs and step-by-step exploration.
 
@@ -81,6 +81,19 @@ The QTM catalog is described by [Ross et al. (2019)](https://doi.org/10.1126/sci
 ## Tests and coverage
 
 The [Tests workflow](https://github.com/xcui1997/ASPECT/actions/workflows/tests.yml) runs unit tests and the small end-to-end example on Python 3.10–3.12. Coverage is reported in the workflow and provided as an XML artifact for each Python version.
+
+## Catalogs used in the AGU 2026 study
+
+The AGU 2026 poster *Do Earthquake Swarms Have Tectonic-Dependent Characteristic Lengths?* applies ASPECT to 128 published earthquake catalogs and finds 978 migrating sequences in natural crustal, volcanic, induced/geothermal, subduction and ridge/transform settings. The full list of catalogs is in [docs/catalogs.md](docs/catalogs.md), with references, paper DOIs, data DOIs and the number of sequences per catalog; a machine-readable copy is in [docs/catalogs.csv](docs/catalogs.csv). Please cite the original catalog papers and data sets when you use these results.
+
+## Future work: global high-quality catalogs
+
+The next step is to run ASPECT systematically on the growing set of high-resolution earthquake catalogs built with deep-learning phase picking, template matching and waveform-based relocation, and to build a consistent global inventory of migrating sequences.
+
+- **Potential sources.** The catalogs in [docs/catalogs.md](docs/catalogs.md) are the first set of candidates. Each entry links to its paper and to an open data set (Zenodo, ScienceBase, PANGAEA, IEDA/MGDS, SCEDC, NCEDC, JMA).
+- **Harmonisation.** We plan to record the magnitude of completeness, location uncertainty and network geometry for each catalog, so that migration lengths and durations from different catalogs can be compared fairly.
+- **Deduplication.** Several regions are covered by more than one catalog, for example Gofar, Ridgecrest, Changning and Weiyuan. We plan to add cross-catalog matching, because the current workflow processes each catalog on its own.
+- **Contributing.** If you maintain a high-quality catalog that should be included, please open an issue with the data DOI and the reference.
 
 ## Citation
 

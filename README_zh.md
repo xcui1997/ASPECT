@@ -82,6 +82,19 @@ QTM 目录见 [Ross et al. (2019)](https://doi.org/10.1126/science.aaw6888)；�
 
 [Tests 工作流](https://github.com/xcui1997/ASPECT/actions/workflows/tests.yml)在 Python 3.10–3.12 上运行单元测试及小样本完整流程。覆盖率显示在运行日志中，并为各 Python 版本提供 XML 报告。
 
+## AGU 2026 研究所用目录
+
+AGU 2026 海报 *Do Earthquake Swarms Have Tectonic-Dependent Characteristic Lengths?* 用 ASPECT 处理了 128 个已发表的地震目录，在天然地壳、火山、诱发/地热、俯冲带和洋中脊/转换断层环境中共识别出 978 个迁移序列。完整目录清单见 [docs/catalogs.md](docs/catalogs.md)，列出了每个目录的参考文献、论文 DOI、数据 DOI 和序列数；机器可读版本见 [docs/catalogs.csv](docs/catalogs.csv)。使用这些结果时，请引用原始目录论文和数据集。
+
+## 未来工作：全球高质量目录
+
+下一步是在越来越多的高分辨率地震目录上系统运行 ASPECT，建立统一的全球迁移序列清单。这些目录多由深度学习拾取、模板匹配和波形重定位构建。
+
+- **潜在来源。** [docs/catalogs.md](docs/catalogs.md) 中的目录是第一批候选。每条都链接到对应论文和公开数据集，来源包括 Zenodo、ScienceBase、PANGAEA、IEDA/MGDS、SCEDC、NCEDC 和 JMA。
+- **统一标准。** 计划记录每个目录的完备震级、定位误差和台网几何，使不同目录得到的迁移长度和持续时间可以公平比较。
+- **去重。** 部分区域有多个目录覆盖，例如 Gofar、Ridgecrest、长宁和威远。当前工作流对每个目录单独处理，因此计划加入跨目录匹配。
+- **欢迎贡献。** 如果你维护的高质量目录应当纳入，请提交 issue，并附上数据 DOI 和参考文献。
+
 ## 引用
 
 使用 ASPECT 时，请引用软件及分析中使用的地震目录：
